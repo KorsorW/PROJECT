@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ConnectSpace — Settings</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <style>
+    /* Small page-specific styles for the settings form */
+    .settings-main { margin-left:250px; padding:20px; max-width:900px; }
+    .settings-card { background:#1e1e1e; padding:18px; border-radius:10px; margin-bottom:14px; }
+    .form-row { display:flex; gap:12px; margin-bottom:12px; }
+    .form-row input, .form-row select { flex:1; padding:10px;border-radius:8px;border:none;background:#121212;color:#e0e0e0; }
+    label { display:block; margin-bottom:6px; color:#cfe8ff; font-size:14px; }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" aria-label="Primary">
+    <div>
+      <div class="logo"><i class="fa-solid fa-rocket"></i><h2>ConnectSpace</h2></div>
+      <nav>
+        <ul>
+          <li><a href="index.html"><i class="fa-solid fa-house"></i> <span>Home</span></a></li>
+          <li><a href="profile.html"><i class="fa-solid fa-user"></i> <span>Profile</span></a></li>
+          <li><a href="notifications.html"><i class="fa-solid fa-bell"></i> <span>Notifications</span></a></li>
+          <li><a href="messages.html"><i class="fa-solid fa-envelope"></i> <span>Messages</span></a></li>
+          <li><a href="settings.html"><i class="fa-solid fa-gear"></i> <span>Settings</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div>
+      <button class="post-btn"><i class="fa-solid fa-pen"></i> Post</button>
+    </div>
+  </aside>
+
+  <!-- Settings content -->
+  <main class="settings-main" role="main">
+    <h2>Account Settings</h2>
+
+    <section class="settings-card">
+      <h3>Profile</h3>
+      <form>
+        <div class="form-row">
+          <div style="flex:0 0 120px;">
+            <label>Avatar</label>
+            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="avatar" style="width:100%;border-radius:8px;"/>
+          </div>
+          <div style="flex:1;">
+            <label for="displayName">Display name</label>
+            <input id="displayName" type="text" value="John Doe" />
+            <label for="bio" style="margin-top:8px;">Bio</label>
+            <input id="bio" type="text" value="Frontend engineer • Coffee lover" />
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="settings-card">
+      <h3>Preferences</h3>
+      <form>
+        <label for="theme">Theme</label>
+        <select id="theme">
+          <option>Dark (default)</option>
+          <option>Light</option>
+        </select>
+
+        <div style="margin-top:12px;">
+          <label>Privacy</label>
+          <div style="display:flex;gap:12px;margin-top:8px;">
+            <div style="background:#121212;padding:10px;border-radius:8px;">Profile visibility<br><small style="color:#97a6bf;">Public</small></div>
+            <div style="background:#121212;padding:10px;border-radius:8px;">Two-factor auth<br><small style="color:#97a6bf;">Not enabled</small></div>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="settings-card">
+      <h3>Danger Zone</h3>
+      <p style="color:#fca5a5;">Delete your account (this is irreversible).</p>
+      <button style="background:#ff4d4f;color:white;padding:8px 12px;border-radius:8px;border:none;cursor:pointer;">Delete account</button>
+    </section>
+
+  </main>
+
+</body>
+</html>

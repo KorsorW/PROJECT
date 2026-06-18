@@ -1,0 +1,254 @@
+/* -------------------------
+   Global Styles
+--------------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  /* background-color: #121212; */
+  background-color: #0b0f14;
+  color: #e0e0e0;
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+/* -------------------------
+   Sidebar
+--------------------------*/
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    width: 22%;
+    position: fixed;
+    background-color: #1a1a1a;
+    padding: 20px;
+    height: 100vh;
+    align-items: flex-start;
+    justify-content: space-between;
+   
+}
+.logo {
+  display: flex;
+  align-items: center;
+ gap: 10px;
+  color: #00acee;
+}
+
+.logo i {
+  font-size: 22px;
+}
+.sidebar nav ul {
+  list-style: none;
+  margin-top: 25px;
+}
+
+.sidebar nav ul li {
+  font-size: 16px;
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.sidebar nav ul li:hover {
+  color: #00acee;
+  transform: translateX(5px);
+}
+.post-btn {
+  padding: 12px;
+  width: 90%;
+  background-color: #00acee;
+  color: #e0e0e0;
+  border-radius: 25px;
+  border: none;
+  font-weight: 500;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.post-btn:hover {
+  background-color: #0095d8;
+}
+.feed {
+  margin-left: 22%;
+  flex: 1;
+  border-right: 1px solid #2a2a2a;
+  padding: 20px;
+  max-width: 650px;
+  z-index: 1;
+  
+}
+.create-post {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid #2a2a2a;
+  border-bottom: 1px solid #2a2a2a;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+.user-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 100%;
+}
+.create-post input {
+   background: #1e1e1e;
+   padding: 12px;
+   flex: 4;
+   border-radius: 25px;
+   border: none;
+ 
+}
+.create-post-btn {
+  padding: 20px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: #00acee;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+
+}
+.post-actions i:hover {
+  color: #0095d8;
+  cursor: pointer;
+
+}
+
+.feed-header {
+ display: flex;
+ justify-content: flex-start;
+ align-items: center;
+ padding: 10px;
+}
+
+.feed-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* post section style  */
+.post {
+display: flex;
+flex-direction: column;
+gap: 15px;
+   background: #1e1e1e;
+   padding: 13px;
+   border-radius: 10px;
+   margin: 15px auto;
+
+
+}
+.post-header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.post-header img {
+  width: 45px;
+  height: 45px;
+  border-radius: 100%;
+}
+.post-header h3 {
+   font-size: 15px;
+}
+.post-header p {
+  color: #707070;
+  font-size: 12px;
+}
+.post-img {
+  border-radius: 10px;
+}
+.post-actions {
+  display: flex;
+  justify-content: space-around;
+}
+.rightbar {
+  display: flex;
+  flex-direction: column;
+  position: fixed ; 
+  right: 0;
+  width: 23%;
+  padding: 15px;
+  gap: 15px;
+  z-index: 99;
+  background-color: #1e1e1e;
+  height: 100vh;
+  overflow-y: auto;
+}
+.search-bar {
+  padding: 10px;
+  background-color: #333;
+  border-radius: 25px;
+}
+.search-bar input {
+  background-color: #333;
+  border: none;
+
+}
+.trends h3 {
+font-size: 16px;
+}
+.trends ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  color: #00acee;
+  gap: 15px;
+}
+.trends {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.trends ul li:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+.suggestions {
+  display: flex;
+   flex-direction: column;
+   gap: 15px;
+}
+.suggestion {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px;
+}
+.suggestion img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+.suggestion button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background-color: #0095d8;
+  border-radius: 30px;
+  color: white;
+  border: none;
+}

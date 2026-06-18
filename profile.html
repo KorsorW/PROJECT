@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ConnectSpace — Profile</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- SIDEBAR (same as other pages) -->
+  <aside class="sidebar" aria-label="Primary">
+    <div>
+      <div class="logo"><i class="fa-solid fa-rocket"></i><h2>ConnectSpace</h2></div>
+      <nav>
+        <ul>
+          <li><a href="index.html"><i class="fa-solid fa-house"></i> <span>Home</span></a></li>
+          <li><a href="profile.html"><i class="fa-solid fa-user"></i> <span>Profile</span></a></li>
+          <li><a href="notifications.html"><i class="fa-solid fa-bell"></i> <span>Notifications</span></a></li>
+          <li><a href="messages.html"><i class="fa-solid fa-envelope"></i> <span>Messages</span></a></li>
+          <li><a href="settings.html"><i class="fa-solid fa-gear"></i> <span>Settings</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div>
+      <button class="post-btn"><i class="fa-solid fa-pen"></i> Post</button>
+    </div>
+  </aside>
+
+  <!-- PROFILE CONTENT -->
+  <main class="feed" role="main">
+    <section class="profile-header">
+      <img src="https://images.unsplash.com/photo-1503264116251-35a269479413?q=80&w=2000&auto=format&fit=crop&ixlib=rb-4.0.3&s=aaabbb" class="banner" alt="Banner" />
+      <div class="profile-info">
+        <img src="https://randomuser.me/api/portraits/men/75.jpg" class="profile-pic large" alt="Profile photo"/>
+        <div>
+          <h2>John Doe</h2>
+          <p class="muted">@john_doe • San Francisco</p>
+          <p>Frontend engineer • Coffee enthusiast • Building small things that matter.</p>
+          <div style="margin-top:10px;">
+            <button class="btn-primary">Edit Profile</button>
+            <button style="margin-left:10px;" class="post-btn"><i class="fa-solid fa-pen"></i> Post</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="user-posts" style="margin-top:18px;">
+      <h3 style="margin-bottom:12px;">Posts</h3>
+
+      <div class="post">
+        <div class="post-header">
+          <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="" />
+          <div>
+            <h3>@john_doe</h3>
+            <p>3d · Frontend</p>
+          </div>
+        </div>
+        <p class="post-text">Launched a micro-tool that streamlines CSS variables — open source 👇</p>
+        <img class="post-img" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=cccddd" alt="tool preview"/>
+        <div class="post-actions">
+          <i class="fa-regular fa-heart"></i>
+          <i class="fa-regular fa-comment"></i>
+          <i class="fa-solid fa-retweet"></i>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-header">
+          <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="" />
+          <div>
+            <h3>@john_doe</h3>
+            <p>1w · Travel</p>
+          </div>
+        </div>
+        <p class="post-text">Weekend trip to the mountains - unplugged and recharged ✨</p>
+        <img class="post-img" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=eeefff" alt="mountains"/>
+        <div class="post-actions">
+          <i class="fa-regular fa-heart"></i>
+          <i class="fa-regular fa-comment"></i>
+          <i class="fa-solid fa-retweet"></i>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- RIGHTBAR (kept minimal for profile) -->
+  <aside class="rightbar" aria-label="Related">
+    <div class="trends">
+      <h3>About</h3>
+      <p style="color:#cfe8ff;">Joined: Jan 2024 • Followers: 1.2k • Following: 340</p>
+    </div>
+
+    <div class="suggestions" style="margin-top:18px;">
+      <h3>Suggested</h3>
+      <div class="suggestion">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User" />
+        <div>
+          <p>@sara_dev</p>
+          <small>Product Designer</small>
+        </div>
+        <button>Follow</button>
+      </div>
+    </div>
+  </aside>
+
+</body>
+</html>

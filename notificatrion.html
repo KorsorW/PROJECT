@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ConnectSpace — Notifications</title>
+  <link rel="stylesheet" href="stylee.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" aria-label="Primary">
+    <div>
+      <div class="logo"><i class="fa-solid fa-rocket"></i><h2>ConnectSpace</h2></div>
+      <nav>
+        <ul>
+          <li><a href="index.html"><i class="fa-solid fa-house"></i> <span>Home</span></a></li>
+          <li><a href="profile.html"><i class="fa-solid fa-user"></i> <span>Profile</span></a></li>
+          <li><a href="notifications.html"><i class="fa-solid fa-bell"></i> <span>Notifications</span></a></li>
+          <li><a href="messages.html"><i class="fa-solid fa-envelope"></i> <span>Messages</span></a></li>
+          <li><a href="settings.html"><i class="fa-solid fa-gear"></i> <span>Settings</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div>
+      <button class="post-btn"><i class="fa-solid fa-pen"></i> Post</button>
+    </div>
+  </aside>
+
+  <!-- MAIN - Notifications list -->
+  <main class="feed" role="main">
+    <header class="feed-header">
+      <h2>Notifications</h2>
+    </header>
+
+    <section style="margin-top:14px;">
+      <ul style="list-style:none;">
+        <li class="post" aria-live="polite">
+          <div style="display:flex;gap:12px;align-items:center;">
+            <img src="https://randomuser.me/api/portraits/women/12.jpg" style="width:48px;height:48px;border-radius:50%;" alt="">
+            <div>
+              <strong>@mia_creates</strong> liked your post.
+              <div style="color:#97a6bf;font-size:13px;margin-top:4px;">2h ago</div>
+            </div>
+          </div>
+        </li>
+
+        <li class="post" aria-live="polite">
+          <div style="display:flex;gap:12px;align-items:center;">
+            <img src="https://randomuser.me/api/portraits/men/22.jpg" style="width:48px;height:48px;border-radius:50%;" alt="">
+            <div>
+              <strong>@luis_code</strong> started following you.
+              <div style="color:#97a6bf;font-size:13px;margin-top:4px;">5h ago</div>
+            </div>
+          </div>
+        </li>
+
+        <li class="post" aria-live="polite">
+          <div style="display:flex;gap:12px;align-items:center;">
+            <img src="https://randomuser.me/api/portraits/men/40.jpg" style="width:48px;height:48px;border-radius:50%;" alt="">
+            <div>
+              <strong>@dev_dan</strong> commented: "Amazing work!".
+              <div style="color:#97a6bf;font-size:13px;margin-top:4px;">1d ago</div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- RIGHTBAR -->
+  <aside class="rightbar" aria-label="Related">
+    <div class="trends">
+      <h3>Activity Tips</h3>
+      <ul>
+        <li>Engage with 5 posts daily.</li>
+        <li>Use tags to increase visibility.</li>
+      </ul>
+    </div>
+  </aside>
+
+</body>
+</html>
